@@ -1,0 +1,190 @@
+@import "/styles/footer.css";
+@import "/index.css";
+@import url(/styles/nav.css);
+/*.services {
+  margin-top: 50px;
+  padding: 80px 20px;
+}
+
+.services-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.services-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.services-header h2 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+.services-header p {
+  font-size: 1.1rem;
+  color: #666;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+}
+
+.service-card {
+  padding: 30px;
+  border: 1px solid #eaeaea;
+  border-radius: 6px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(14px) saturate(180%);
+  -webkit-backdrop-filter: blur(14px) saturate(180%);
+
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25),
+    inset 0 1px 1px rgba(255, 255, 255, 0.4);
+}
+
+.service-card h3 {
+  font-size: 1.4rem;
+  margin-bottom: 15px;
+}
+
+.service-card p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #555;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.skills {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+}
+
+
+@media (max-width: 768px) {
+  .services-header h2 {
+    font-size: 2rem;
+  }
+}
+
+.card {
+  width: 300px;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+  transition: height 0.4s ease;
+}
+
+.card-header {
+  padding: 20px;
+  background: #2c3e50;
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.card-content {
+  padding: 0 20px;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease, padding 0.4s ease;
+}
+
+.card:hover .card-content {
+  max-height: 200px;
+  padding: 20px;
+}
+
+.card-content p {
+  margin: 0;
+  color: #333333;
+  line-height: 1.5;
+} */
+.responsive-img {
+  height: 100px;
+  /* max-width: 100%; */
+  height: auto;
+  display: block;
+}
+.services-header {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 60px;
+  gap: 10px;
+}
+.container-card {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 20px;
+  width: 1200px;
+}
+
+.card {
+  border-radius: 12px;
+  padding: 20px;
+  height: 160px;
+  overflow: hidden;
+  transition: all 0.35s ease;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(14px) saturate(180%);
+  -webkit-backdrop-filter: blur(14px) saturate(180%);
+
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25),
+    inset 0 1px 1px rgba(255, 255, 255, 0.4);
+}
+
+.card h3 {
+  margin: 0 0 10px;
+}
+
+.card .preview {
+  opacity: 1;
+  transition: opacity 0.3s ease;
+}
+
+.card .conten {
+  opacity: 0;
+  transform: translateY(10px);
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  height: 260px;
+  transform: translateY(-6px);
+}
+
+.card:hover .preview {
+  opacity: 0;
+}
+
+.card:hover .conten {
+  opacity: 1;
+  transform: translateY(0);
+}

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Hover Card</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background: #f4f6f8;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+      }
+
+      .card {
+        width: 300px;
+        background: #ffffff;
+        border-radius: 10px;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+        overflow: hidden;
+        transition: height 0.4s ease;
+      }
+
+      .card-header {
+        padding: 20px;
+        background: #2c3e50;
+        color: #ffffff;
+        font-size: 20px;
+        font-weight: bold;
+      }
+
+      .card-content {
+        padding: 0 20px;
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.4s ease, padding 0.4s ease;
+      }
+
+      .card:hover .card-content {
+        max-height: 200px;
+        padding: 20px;
+      }
+
+      .card-content p {
+        margin: 0;
+        color: white;
+        line-height: 1.5;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <div class="card-header">Card Heading</div>
+      <div class="card-content">
+        <p>
+          This is the detailed content that appears when you hover over the
+          card. You can place text, links, or other elements here.
+        </p>
+      </div>
+    </div>
+  </body>
+</html>
